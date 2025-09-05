@@ -5,7 +5,7 @@
 }
 
 body {
-    background-image: url("./finallook.jpg") ;
+    background-image: url("../img/finallook.jpg") ;
     background-size: cover;
     background-position: center;
     background-attachment: fixed;

@@ -4,13 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="./style3.css">
+    <link rel="stylesheet" href="./css/style3.css">
     <style>
-        h1{
-            font-size: 40px;
-            font-style: italic;
-        }
-        .menu-content {
+    h1 {
+    font-size: 40px;
+    font-style: italic;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.menu-content {
     text-align: center;
     padding: 50px;
 }
@@ -20,45 +23,56 @@
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 20px;
     padding: 20px;
-    z-index: -1;
-    
+    z-index: 0; /* removed negative z-index */
 }
 
 .menu-category {
     background: rgba(255, 255, 255, 0.1);
     padding: 20px;
     border-radius: 10px;
-    backdrop-filter: blur(10px);z-index: 0;
+    backdrop-filter: blur(10px);
 }
 
 .menu-category h2 {
     color: #ffcc00;
     font-size: 22px;
+    margin-bottom: 15px;
 }
 
 .menu-category ul {
     list-style: none;
     padding: 0;
+    margin: 0;
 }
 
 .menu-category li {
     font-size: 18px;
-    margin: 10px 0;
+    margin-bottom: 10px;
     display: flex;
     align-items: center;
+    justify-content: space-between;
 }
 
-.menu-category img {
-    width: 60px;
-    height: 60px;
+.menu-category li img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
     border-radius: 10px;
     margin-right: 10px;
+    flex-shrink: 0;
 }
 
 .menu-category span {
     font-style: italic;
-    font-size: 20px;
-    color:mediumvioletred;
+    font-size: 18px;
+    color: mediumvioletred;
+}
+
+/* Price styling */
+.price {
+    font-weight: bold;
+    color: #e91e63;
+    margin-left: 10px;
 }
 </style>
 
@@ -85,100 +99,101 @@
     <br>
     <div class="menu-grid">
         
-        <div class="menu-category">
-            <h2>🇮🇳 Indian</h2>
-            <ul>
-                <li><img src="./naan.avif" alt="Butter Naan Chicken"> Butter Chicken - <span>Royal Silk Naan</span></li>
-                <li><img src="./i2.jpg" alt="Paneer Tikka"> Paneer Tikka - <span>The Royal Bites</span></li>
-                <li><img src="./i3.webp" alt="Hyderabadi Biryani"> Hyderabadi Biryani - <span>The Aroma Mystery</span></li>
-            </ul>
-        </div>
+    <div class="menu-category">
+    <h2>🇮🇳 Indian</h2>
+    <ul>
+        <li><img src="./img/naan.avif" alt="Butter Naan Chicken"> Butter Chicken - <span>Royal Silk Naan</span> - <span class="price">₹250</span></li>
+        <li><img src="./img/i2.jpg" alt="Paneer Tikka"> Paneer Tikka - <span>The Royal Bites</span> - <span class="price">₹220</span></li>
+        <li><img src="./img/i3.webp" alt="Hyderabadi Biryani"> Hyderabadi Biryani - <span>The Aroma Mystery</span> - <span class="price">₹300</span></li>
+    </ul>
+</div>
 
-        <div class="menu-category">
-            <h2>🇰🇷 Korean</h2>
-            <ul>
-                <li><img src="./k1.jpg" alt="Bibimbap"> Bibimbap - <span>Color Burst Bowl</span></li>
-                <li><img src="./k2.jpg" alt="Kimchi Jjigae"> Kimchi Jjigae - <span>Spice Whisper</span></li>
-                <li><img src="./k3.jpg" alt="Jjajangmyeon"> Jjajangmyeon - <span>Midnight Crave</span></li>
-            </ul>
-        </div>
+<div class="menu-category">
+    <h2>🇰🇷 Korean</h2>
+    <ul>
+        <li><img src="./img/k1.jpg" alt="Bibimbap"> Bibimbap - <span>Color Burst Bowl</span> - <span class="price">₹320</span></li>
+        <li><img src="./img/k2.jpg" alt="Kimchi Jjigae"> Kimchi Jjigae - <span>Spice Whisper</span> - <span class="price">₹280</span></li>
+        <li><img src="./img/k3.jpg" alt="Jjajangmyeon"> Jjajangmyeon - <span>Midnight Crave</span> - <span class="price">₹300</span></li>
+    </ul>
+</div>
 
-        <div class="menu-category">
-            <h2>🇹🇭 Thai</h2>
-            <ul>
-                <li><img src="./padthai.webp" alt="Pad Thai"> Pad Thai - <span>Bangkok Bliss</span></li>
-                <li><img src="./t2.jpg" alt="Green Curry"> Green Curry - <span>Liquid Gold</span></li>
-                <li><img src="./t3.jpg" alt="Tom Yum Soup"> Tom Yum Soup - <span>The Fiery Splash</span></li>
-            </ul>
-        </div>
+<div class="menu-category">
+    <h2>🇹🇭 Thai</h2>
+    <ul>
+        <li><img src="./img/padthai.webp" alt="Pad Thai"> Pad Thai - <span>Bangkok Bliss</span> - <span class="price">₹270</span></li>
+        <li><img src="./img/t2.jpg" alt="Green Curry"> Green Curry - <span>Liquid Gold</span> - <span class="price">₹290</span></li>
+        <li><img src="./img/t3.jpg" alt="Tom Yum Soup"> Tom Yum Soup - <span>The Fiery Splash</span> - <span class="price">₹250</span></li>
+    </ul>
+</div>
 
-        <div class="menu-category">
-            <h2>🇮🇹 Italian</h2>
-            <ul>
-                <li><img src="./it1.jpg" alt="Pasta Carbonara"> Pasta Carbonara - <span>The Creamy Fantasy</span></li>
-                <li><img src="./it2.jpg" alt="Margherita Pizza"> Margherita Pizza - <span>Timeless Classic</span></li>
-                <li><img src="it3.png" alt="Lasagna"> Lasagna - <span>Layered Delight</span></li>
-            </ul>
-        </div>
+<div class="menu-category">
+    <h2>🇮🇹 Italian</h2>
+    <ul>
+        <li><img src="./img/it1.jpg" alt="Pasta Carbonara"> Pasta Carbonara - <span>The Creamy Fantasy</span> - <span class="price">₹350</span></li>
+        <li><img src="./img/it2.jpg" alt="Margherita Pizza"> Margherita Pizza - <span>Timeless Classic</span> - <span class="price">₹300</span></li>
+        <li><img src="./img/it3.png" alt="Lasagna"> Lasagna - <span>Layered Delight</span> - <span class="price">₹400</span></li>
+    </ul>
+</div>
 
-        <div class="menu-category">
-            <h2>🇯🇵 Japanese</h2>
-            <ul>
-                <li><img src="ramen.jpg" alt="Ramen"> Ramen - <span>Heaven in a Bowl</span></li>
-                <li><img src="./j2.jpg" alt="Sushi"> Sushi - <span>The Ocean’s Treasure</span></li>
-                <li><img src="./j3.jpg" alt="Okonomiyaki"> Okonomiyaki - <span>Street Magic</span></li>
-            </ul>
-        </div>
+<div class="menu-category">
+    <h2>🇯🇵 Japanese</h2>
+    <ul>
+        <li><img src="./img/ramen.jpg" alt="Ramen"> Ramen - <span>Heaven in a Bowl</span> - <span class="price">₹330</span></li>
+        <li><img src="./img/j2.jpg" alt="Sushi"> Sushi - <span>The Ocean’s Treasure</span> - <span class="price">₹450</span></li>
+        <li><img src="./img/j3.jpg" alt="Okonomiyaki"> Okonomiyaki - <span>Street Magic</span> - <span class="price">₹300</span></li>
+    </ul>
+</div>
 
-        <div class="menu-category">
-            <h2>🇺🇸 American</h2>
-            <ul>
-                <li><img src="./am1.jpg" alt="Cheeseburger"> Cheeseburger - <span>The All-Star</span></li>
-                <li><img src="./am2.webp" alt="Buffalo Wings"> Buffalo Wings - <span>Spicy Knockout</span></li>
-                <li><img src="./am3.jpg" alt="Mac & Cheese"> Mac & Cheese - <span>Golden Comfort</span></li>
-            </ul>
-        </div>
+<div class="menu-category">
+    <h2>🇺🇸 American</h2>
+    <ul>
+        <li><img src="./img/am1.jpg" alt="Cheeseburger"> Cheeseburger - <span>The All-Star</span> - <span class="price">₹280</span></li>
+        <li><img src="./img/am2.webp" alt="Buffalo Wings"> Buffalo Wings - <span>Spicy Knockout</span> - <span class="price">₹320</span></li>
+        <li><img src="./img/am3.jpg" alt="Mac & Cheese"> Mac & Cheese - <span>Golden Comfort</span> - <span class="price">₹260</span></li>
+    </ul>
+</div>
 
-        <div class="menu-category">
-            <h2>🇫🇷 French</h2>
-            <ul>
-                <li><img src="./fr1.jpg" alt="Croissant"> Croissant - <span>The Buttery Fluff</span></li>
-                <li><img src="./fr2.JPG" alt="Ratatouille"> Ratatouille - <span>The Artist’s Plate</span></li>
-                <li><img src="./fr3.jpg" alt="Soufflé"> Soufflé - <span>Sweet Air</span></li>
-            </ul>
-        </div>
+<div class="menu-category">
+    <h2>🇫🇷 French</h2>
+    <ul>
+        <li><img src="./img/fr1.jpg" alt="Croissant"> Croissant - <span>The Buttery Fluff</span> - <span class="price">₹180</span></li>
+        <li><img src="./img/fr2.JPG" alt="Ratatouille"> Ratatouille - <span>The Artist’s Plate</span> - <span class="price">₹350</span></li>
+        <li><img src="./img/fr3.jpg" alt="Soufflé"> Soufflé - <span>Sweet Air</span> - <span class="price">₹220</span></li>
+    </ul>
+</div>
 
-        <div class="menu-category">
-            <h2>🇪🇸 Spanish</h2>
-            <ul>
-                <li><img src="./sp1.jpg" alt="Paella"> Paella - <span>The Golden Feast</span></li>
-                <li><img src="./sp2.jpg" alt="Churros"> Churros - <span>Sweet Addiction</span></li>
-                <li><img src="./sp3.webp" alt="Gazpacho"> Gazpacho - <span>Cool Elegance</span></li>
-            </ul>
-        </div>
+<div class="menu-category">
+    <h2>🇪🇸 Spanish</h2>
+    <ul>
+        <li><img src="./img/sp1.jpg" alt="Paella"> Paella - <span>The Golden Feast</span> - <span class="price">₹400</span></li>
+        <li><img src="./img/sp2.jpg" alt="Churros"> Churros - <span>Sweet Addiction</span> - <span class="price">₹180</span></li>
+        <li><img src="./img/sp3.webp" alt="Gazpacho"> Gazpacho - <span>Cool Elegance</span> - <span class="price">₹230</span></li>
+    </ul>
+</div>
 
-        <div class="menu-category">
-            <h2>🇨🇳 Chinese</h2>
-            <ul>
-                <li><img src="./ch1.jpg" alt="Dumplings"> Dumplings - <span>Pocket of Joy</span></li>
-                <li><img src="./ch2.webp" alt="Peking Duck"> Peking Duck - <span>The Emperor’s Treat</span></li>
-                <li><img src="./ch3.jpg" alt="Hot Pot"> Hot Pot - <span>Fiery Harmony</span></li>
-            </ul>
-        </div>
+<div class="menu-category">
+    <h2>🇨🇳 Chinese</h2>
+    <ul>
+        <li><img src="./img/ch1.jpg" alt="Dumplings"> Dumplings - <span>Pocket of Joy</span> - <span class="price">₹220</span></li>
+        <li><img src="./img/ch2.webp" alt="Peking Duck"> Peking Duck - <span>The Emperor’s Treat</span> - <span class="price">₹450</span></li>
+        <li><img src="./img/ch3.jpg" alt="Hot Pot"> Hot Pot - <span>Fiery Harmony</span> - <span class="price">₹550</span></li>
+    </ul>
+</div>
 
-        <div class="menu-category">
-            <h2>🇹🇼 Taiwanese</h2>
-            <ul>
-                <li><img src="./tw1.jpg" alt="Bubble Tea"> Bubble Tea - <span>The Pearl Charm</span></li>
-                <li><img src="./tw2.jpg" alt="Beef Noodle Soup"> Beef Noodle Soup - <span>The Street King</span></li>
-                <li><img src="./tw3.jpg" alt="Taiwanese Fried Chicken"> Taiwanese Fried Chicken - <span>The Ultimate Crisp</span></li>
-            </ul>
-        </div>
+<div class="menu-category">
+    <h2>🇹🇼 Taiwanese</h2>
+    <ul>
+        <li><img src="./img/tw1.jpg" alt="Bubble Tea"> Bubble Tea - <span>The Pearl Charm</span> - <span class="price">₹250</span></li>
+        <li><img src="./img/tw2.jpg" alt="Beef Noodle Soup"> Beef Noodle Soup - <span>The Street King</span> - <span class="price">₹350</span></li>
+        <li><img src="./img/tw3.jpg" alt="Taiwanese Fried Chicken"> Taiwanese Fried Chicken - <span>The Ultimate Crisp</span> - <span class="price">₹230</span></li>
+    </ul>
+</div>
+
 
     </div>
 </section>
 
 
-    <script src="./proj.js"></script>
+    <script src="./js/proj.js"></script>
 </body>
 </html>
