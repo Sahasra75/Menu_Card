@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style3.css">
+    <style>
+        .contact-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('./finallook.jpg'); 
+    background-size: cover;
+    background-position: center;
+}
+
+.contact-box {
+    background: rgba(255, 255, 255, 0.193); /* Light transparent box */
+    backdrop-filter: blur(10px); /* Blur effect */
+    padding: 20px 40px;
+    border-radius: 10px;
+    text-align: center;
+    width: 100%; /* Adjust width as needed */
+    max-width: 700px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.contact-box h1 {
+    font-size: 57px;
+    color: white;
+}
+
+    </style>
+</head>
+<body id="contact">
+    <!-- Hamburger Menu Button -->
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+    
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar" id="sidebar">
+    <ul>
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="menu.html">Explore Menu</a></li>
+        <!-- <li><a href="about.html" >About</a></li> -->
+        <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+</nav>
+<div class="contact-container">
+    <div class="contact-box">
+        <h1>Contact Us</h1>
+        <p>📍 Location: vadlamudi,tenali road, Guntur,AP </p>
+        <p>📞 Phone: +91 9876543210</p>
+        <p>📧 Email: sarvkimrestaurant@gmail.com</p>
+    </div>
+</div>
+    <script src="./proj.js"></script>
+</body>
+</html>

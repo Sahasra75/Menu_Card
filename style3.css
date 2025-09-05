@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: cursive;
+}
+
+body {
+    background-image: url("./carddd.webp") ;
+    background-size:cover;
+    background-position:center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    text-align: center; 
+    position: relative;
+    min-height: 100vh; 
+}
+
+h1{
+    color:white;
+    text-shadow: 5px 3px #002147;
+    /* text-decoration: underline; */
+    font-weight: bolder;
+    text-transform: capitalize;
+}
+div{
+    color:chartreuse;
+    font-family: cursive;
+    font-size: 40px;
+    font-weight: 900;
+    font-style: italic;
+}
+p{
+    color:rgb(18, 57, 18);
+    font-family: cursive;
+    /* font-size: 1.5rem; */
+    font-weight: bolder;
+}
+.hamburger {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    font-size: 30px;
+    cursor: pointer;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 15px;
+    z-index: 9999;
+}
+
+.hamburger:hover {
+    background: #800020;
+}
+
+/* Sidebar Navigation (Hidden by Default) */
+.sidebar {
+    width: 200px;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.8);
+    position: fixed;
+    top: 0;
+    left: -200px; /* Initially Hidden */
+    transition: 0.3s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    padding-top: 50px;
+    z-index: 1000;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+}
+
+.sidebar ul li {
+    width: 100%;
+}
+
+.sidebar ul li a {
+    display: block;
+    padding: 15px;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a.active {
+    background: #800020;
+}
+
+/* Show Sidebar when Active */
+.sidebar.active {
+    left: 0;
+}
